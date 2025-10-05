@@ -1,0 +1,157 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #f8faff, #e3f2fd);
+  color: #333;
+  display: flex;
+   justify-content: center;
+  align-items: center;
+  height: 100vh;
+   overflow-y: auto;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+
+  padding: 2rem;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  font-weight: 60;
+  margin-bottom: 2rem;
+  color: #222;
+}
+
+.hero h1 span {
+  color: #01376d; /* Blue highlight */
+}
+
+/* Banner */
+.banner {
+  width: 100%;
+  height: 200px;
+  background: url("banner.jpg") center/cover no-repeat;
+  border-radius: 2px;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.btn {
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn.primary {
+  background-color: #f2f3f5;
+  color: #01376d;
+   border: 2px solid #01376d;
+}
+
+.btn.primary:hover,.btn.secondary:hover {
+  background-color: #01376d;
+  color: #fafbfc;
+  border: 2px solid #01376d;
+}
+
+.btn.secondary {
+  background-color: #fff;
+  color: #01376d;
+  border: 2px solid #01376d;
+}
+
+#img{
+    border-radius: 50%;
+    width: 100px;
+  height: 100px;
+}
+
+
+.modal ,#singupmodel{
+  display: none; /* Hidden initially */
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  overflow-y: auto;
+}
+
+.modal-content,#sing-content {
+  background-color: #fff;
+  margin: 15% auto;
+  padding: 20px;
+  border-radius: 8px;
+  width: 300px;
+  text-align: center;
+}
+
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+input {
+  width: 90%;
+  padding: 8px;
+  margin: 10px 0;
+}
+fieldset{
+    border:none;
+    flex-direction: column;
+    display: flex;
+  align-items: flex-start; 
+  padding-left: 15px;
+}
+.gender{
+  display: block;
+  text-align: left;
+}
+#gen1{
+  display: inline;
+  width: 20%;
+}
+#gen2{
+  display: inline;
+  width: 20%;
+}
+
+button {
+  padding: 5px 16px;
+  cursor: pointer;
+}
+
+#logsin,#sing{
+  display: flex;
+  justify-content: space-between;
+  justify-items: center;
+  align-items: center;
+  padding: 14px;
+}
+#singup{
+  color: #520aa5;
+  cursor: pointer;
+}
+/* singup*/

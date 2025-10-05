@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+    <head>
+         <title>STUDYBUDDY</title>
+         <meta charset="UTF-8">
+         <meta name="viewport" content="width=device-width,intial-scale=1.0">
+         <link rel="stylesheet" href="index.css">
+         
+    </head>
+    <body id="hbody">
+      
+         <header class="hero">
+            
+        <div id="imgdiv"><img src="download.png" alt="icon" id="img"></div>    
+    <h1>Unlock your potential with your new <span>Study Buddy!</span></h1>
+    <div class="banner"></div>
+    <div class="buttons">
+      <button class="btn primary">Add Extension</button>
+      <button class="btn secondary">Start Asking</button>
+    </div>
+    <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span id="closeBtn" class="close">&times;</span>
+      <h2>Login</h2>
+      <form id="loginForm">
+        <input type="text" placeholder="Username" required><br>
+         <input type="email" placeholder="Email" required><br>
+         <input type="number" placeholder="Phone number" required><br>
+         <input type="password" placeholder="Password" required><br>
+        <div id="logsin"><div><button type="submit">Login</button></div>
+        <div> <a id="singup">Singup</a></div></div>
+        
+      </form>
+    </div>
+
+  </div>
+  <div id="singupmodel">
+    <div id="sing-content">
+       <span id="closeBtn2" class="close">&times;</span>
+             <h2>Singup</h2>
+      <form id="loginForm">
+        <input type="text" placeholder="Username" required><br>
+         <input type="email" placeholder="Email" required><br>
+         <input type="number" placeholder="Phone number" required><br>
+         <input type="password" placeholder="Password" required><br>
+        <input type="number" placeholder="Age" required><br>
+         <fieldset >
+          <p><b>Gender:</b></p>
+           <label class="gender"><input id="gen1" type="radio" class="radio" name="gender" required>Femal</label>
+           <label class="gender"><input id="gen2" type="radio" class="radio" name="gender"required>Male</label>
+           </fieldset>
+       <input type="checkbox" placeholder="Are you.."> <select>
+          <option>Student</option>
+          <option>Working Profectinal</option>
+        </select>
+        <div id="sing"><div><button type="submit">Singup</button></div>
+        
+        
+      </form>
+      </div>
+  </div>
+  </header>
+  <script src="index.js"></script>
+    </body>
+</html>
